@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-editorial-cream: #FAF9F6;
+  --color-editorial-charcoal: #1A1A1A;
+  --color-editorial-dark-charcoal: #111110;
+  
+  --font-serif: "Georgia", ui-serif, serif;
+  --font-sans: "Helvetica Neue", Arial, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Base resets & custom variables for high contrast */
+@layer base {
+  body {
+    background-color: #FAF9F6;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom visual styles resembling premium news publications */
+.editorial-title {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.editorial-body {
+  font-family: var(--font-serif);
+  line-height: 1.8;
+  color: rgba(26, 26, 26, 0.85);
+}
+
+.dark .editorial-body {
+  color: rgba(250, 249, 246, 0.85);
+}
+
+.editorial-caps {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.editorial-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark .editorial-card {
+  background-color: #161615;
+  border: 1px solid rgba(250, 249, 246, 0.08);
+}
